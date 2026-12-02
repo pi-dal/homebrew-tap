@@ -1,15 +1,14 @@
 class AgySwitch < Formula
   desc "TUI to switch the Google account used by the Antigravity CLI (agy)"
   homepage "https://github.com/pi-dal/agy-switch"
-  url "https://github.com/pi-dal/agy-switch/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "860d51f50470e69a4c3a736f1f48b4b9c9a3eaff006b048663bddc2ebf187aff"
+  url "https://github.com/pi-dal/agy-switch/releases/download/v0.1.0/agy-switch-0.1.0-darwin-universal.tar.gz"
+  sha256 "7c62a8be23b5bfaf3fbfe469de0b079cf219ffffe15fa732c08a9f98a7d81538"
   license "MIT"
 
-  depends_on "go" => :build
   depends_on :macos
 
   def install
-    system "go", "build", *std_go_args(ldflags: "-X main.version=#{version}")
+    bin.install "agy-switch"
   end
 
   def caveats
