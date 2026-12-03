@@ -1,8 +1,8 @@
 class AgySwitch < Formula
   desc "TUI to switch the Google account used by the Antigravity CLI (agy)"
   homepage "https://github.com/pi-dal/agy-switch"
-  url "https://github.com/pi-dal/agy-switch/releases/download/v0.1.0/agy-switch-0.1.0-darwin-universal.tar.gz"
-  sha256 "7c62a8be23b5bfaf3fbfe469de0b079cf219ffffe15fa732c08a9f98a7d81538"
+  url "https://github.com/pi-dal/agy-switch/releases/download/v0.2.0/agy-switch-0.2.0-darwin-universal.tar.gz"
+  sha256 "29a5aa78303060868e6e24a43f063bd2fa0122891b5ad9769b803fcbcb639035"
   license "MIT"
 
   depends_on :macos
