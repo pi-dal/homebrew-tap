@@ -8,6 +8,7 @@ Homebrew packages for pi-dal projects are maintained here rather than in the app
 | [VoicePi](https://github.com/pi-dal/VoicePi) | `brew install --cask pi-dal/tap/voicepi` | macOS 14+ |
 | [sakamoto](https://github.com/pi-dal/sakamoto) | `brew install pi-dal/tap/sakamoto` | macOS |
 | [agy-switch](https://github.com/pi-dal/agy-switch) | `brew install pi-dal/tap/agy-switch` | macOS |
+| [goodnotes-cli](https://github.com/pi-dal/goodnotes-cli) | `brew install pi-dal/tap/goodnotes-cli` | macOS |
 
 The tap is added automatically on first install. For later updates, run `brew update && brew upgrade` (or specify the package). The casks use published release assets and their SHA-256 checksums; update them here when publishing new releases.
 
@@ -79,3 +80,12 @@ agy-switch
 ```
 
 Account switching is not an official Antigravity feature. Read the [Terms of use](https://github.com/pi-dal/agy-switch#terms-of-use) section before use, and use it only with your own accounts.
+
+## goodnotes-cli
+
+Local macOS CLI (`goodnotes`) for `Goodnotes.app` — headless read-only container inspection, handwriting OCR & PDF search, PDF/Markdown/PNG export, and sync-safe notebook creation & PDF page editing. Source, documentation, and license: [pi-dal/goodnotes-cli](https://github.com/pi-dal/goodnotes-cli).
+
+```bash
+brew install pi-dal/tap/goodnotes-cli
+goodnotes status
+```

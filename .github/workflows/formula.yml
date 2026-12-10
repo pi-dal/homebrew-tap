@@ -19,8 +19,8 @@ jobs:
           if brew command trust >/dev/null 2>&1; then brew trust pi-dal/tap; fi
       - name: Audit and style
         run: |
-          brew audit --strict pi-dal/tap/sakamoto pi-dal/tap/voicepi pi-dal/tap/agent-explorer pi-dal/tap/agy-switch
-          brew style pi-dal/tap/sakamoto pi-dal/tap/voicepi pi-dal/tap/agent-explorer pi-dal/tap/agy-switch
+          brew audit --strict pi-dal/tap/sakamoto pi-dal/tap/voicepi pi-dal/tap/agent-explorer pi-dal/tap/agy-switch pi-dal/tap/goodnotes-cli
+          brew style pi-dal/tap/sakamoto pi-dal/tap/voicepi pi-dal/tap/agent-explorer pi-dal/tap/agy-switch pi-dal/tap/goodnotes-cli
       - name: Install from source
         run: brew install --build-from-source pi-dal/tap/sakamoto
       - name: CLI and formula smoke tests
@@ -38,6 +38,13 @@ jobs:
           agy-switch version
           codesign --verify --strict "$(brew --prefix)/bin/agy-switch"
           lipo -info "$(brew --prefix)/bin/agy-switch" | grep -q 'x86_64 arm64'
+      - name: goodnotes-cli install and smoke test
+        run: |
+          brew install pi-dal/tap/goodnotes-cli
+          brew test pi-dal/tap/goodnotes-cli
+          goodnotes version
+          codesign --verify --strict "$(brew --prefix)/bin/goodnotes"
+          lipo -info "$(brew --prefix)/bin/goodnotes" | grep -q 'x86_64 arm64'
       - name: Verify desktop cask when published
         if: hashFiles('Casks/sakamoto-desktop.rb') != ''
         run: |
