@@ -7,6 +7,7 @@ Homebrew packages for pi-dal projects are maintained here rather than in the app
 | [Agent Explorer](https://github.com/pi-dal/agent-explorer) | `brew install --cask pi-dal/tap/agent-explorer` | macOS Apple Silicon |
 | [VoicePi](https://github.com/pi-dal/VoicePi) | `brew install --cask pi-dal/tap/voicepi` | macOS 14+ |
 | [sakamoto](https://github.com/pi-dal/sakamoto) | `brew install pi-dal/tap/sakamoto` | macOS |
+| [Agy Switch Bar](https://github.com/pi-dal/agy-switch#menu-bar-app) | `brew install --cask pi-dal/tap/agy-switch-bar` | macOS 13+ |
 | [agy-switch](https://github.com/pi-dal/agy-switch) | `brew install pi-dal/tap/agy-switch` | macOS |
 | [goodnotes-cli](https://github.com/pi-dal/goodnotes-cli) | `brew install pi-dal/tap/goodnotes-cli` | macOS |
 
@@ -69,6 +70,17 @@ The command asks before creating a root launchd service; existing/partial instal
 Current formula: **sakamoto v0.2.7** (adds safe `setup`/`setup --check` and DNS generation hardening). Launchd starts the services but **does not reconnect the VPN or protected DNS after a reboot**; reconnect manually and verify. Native protected DNS is opt-in and needs a reviewed administrative root-daemon upgrade through the installed `enable-dns-guard.sh` helper; a formula upgrade alone never changes system DNS. Optional iCloud source sync now discovers the actual local conf and relative includes with `include_conf: true`; old nodes-only consent is preserved until explicit opt-in. Unmatched policy is a click/Enter three-state switch; auto-learning only handles unmatched direct dial timeouts, not HTTP challenges or existing proxy routes. Native Rule/Global/Direct modes require sing-box 1.14.2+, regeneration and one planned reconnect for older configs; subsequent mode switches apply to new connections without restarting the TUN. The user-level watcher exposes `sakamoto recover` to queue fresh group tests for integrations such as pi-proxy-guard, without restarting the TUN. To upgrade later: `brew update && brew upgrade pi-dal/tap/sakamoto`. It builds a versioned source archive with Homebrew's Go build dependency; sing-box is a runtime dependency. No user nodes, API credentials, or generated configurations are published. The separately licensed About portrait's credits are included in the installed `NOTICE.md` and `portrait-license.md`.
 
 **Platform status:** Apple Silicon installation is tested in clean macOS CI. Intel installation is not verified for this release: Homebrew currently has no Intel bottle for the required recent sing-box, and building that upstream dependency from source can take a very long time. Do not treat the macOS Intel path as tested.
+
+## Agy Switch Bar
+
+A menu bar app for switching Antigravity CLI accounts and checking remaining quota. It shares saved accounts with agy-switch and works independently of the CLI package.
+
+```bash
+brew install --cask pi-dal/tap/agy-switch-bar
+open -a "Agy Switch Bar"
+```
+
+The universal app is ad-hoc signed. Apple has not notarized it, so macOS may block first launch. Review the [terms of use](https://github.com/pi-dal/agy-switch#terms-of-use) before use.
 
 ## agy-switch
 
