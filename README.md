@@ -73,14 +73,14 @@ Current formula: **sakamoto v0.2.7** (adds safe `setup`/`setup --check` and DNS 
 
 ## Agy Switch Bar
 
-A menu bar app for switching Antigravity CLI accounts and checking remaining quota. It shares saved accounts with agy-switch and works independently of the CLI package.
+A menu bar app for switching Antigravity CLI accounts and checking remaining quota. It uses the agy-switch CLI as its backend. Homebrew installs the CLI dependency automatically.
 
 ```bash
 brew install --cask pi-dal/tap/agy-switch-bar
 open -a "Agy Switch Bar"
 ```
 
-The universal app is ad-hoc signed. Apple has not notarized it, so macOS may block first launch. Review the [terms of use](https://github.com/pi-dal/agy-switch#terms-of-use) before use.
+Agy Switch Bar 0.2.0 requires agy-switch 0.4.0 or later. If Homebrew kept an older version, run `brew upgrade pi-dal/tap/agy-switch`. The universal app is ad-hoc signed. Apple has not notarized it, so macOS may block first launch. Review the [terms of use](https://github.com/pi-dal/agy-switch#terms-of-use) before use.
 
 ## agy-switch
 

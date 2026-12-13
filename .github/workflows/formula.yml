@@ -31,14 +31,7 @@ jobs:
           test -f "$(brew --prefix)/share/sakamoto/launchd/dev.sakamoto.daemon.plist.in"
           test -f "$(brew --prefix)/share/sakamoto/NOTICE.md"
           test -f "$(brew --prefix)/share/sakamoto/portrait-license.md"
-      - name: agy-switch install and smoke test
-        run: |
-          brew install pi-dal/tap/agy-switch
-          brew test pi-dal/tap/agy-switch
-          agy-switch version
-          codesign --verify --strict "$(brew --prefix)/bin/agy-switch"
-          lipo -info "$(brew --prefix)/bin/agy-switch" | grep -q 'x86_64 arm64'
-      - name: Check Agy Switch Bar cask
+      - name: Install Agy Switch Bar and its CLI dependency
         run: |
           brew audit --cask --strict pi-dal/tap/agy-switch-bar
           brew style --cask pi-dal/tap/agy-switch-bar
@@ -49,6 +42,15 @@ jobs:
           lipo "$bin" -verify_arch arm64 x86_64
           test "$(plutil -extract LSUIElement raw "$app/Contents/Info.plist")" = true
           test "$("$bin" --version)" = "Agy Switch Bar $(plutil -extract CFBundleShortVersionString raw "$app/Contents/Info.plist")"
+      - name: Verify the CLI supplied by the cask
+        run: |
+          brew test pi-dal/tap/agy-switch
+          agy-switch version
+          codesign --verify --strict "$(brew --prefix)/bin/agy-switch"
+          lipo "$(brew --prefix)/bin/agy-switch" -verify_arch arm64 x86_64
+          export AGY_SWITCH_INDEX="$RUNNER_TEMP/empty-profiles.json"
+          export AGY_SWITCH_ACTIVE_SERVICE="agy-switch-ci-$GITHUB_RUN_ID"
+          agy-switch status --json | jq -e '.api_version == 1 and .active == "" and .accounts == []'
       - name: goodnotes-cli install and smoke test
         run: |
           brew install pi-dal/tap/goodnotes-cli
