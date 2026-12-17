@@ -1,6 +1,6 @@
 cask "herdr-agent" do
-  version "0.1.0"
-  sha256 "94c7c0f249d7b9848d5a899d79e8bc0781f9858cf9dcc6632839867b9049d6b2"
+  version "0.1.1"
+  sha256 "7ab1a684641a2702c2985b8e0c008cc2d6bfae7c91c9ae77c2e41fd4d77dc547"
 
   url "https://github.com/pi-dal/homebrew-tap/releases/download/herdr-agent-v#{version}/HerdrAgent-#{version}-darwin-arm64.zip"
   name "HerdrAgent"
