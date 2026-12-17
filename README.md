@@ -4,6 +4,7 @@ Homebrew packages for pi-dal projects are maintained here rather than in the app
 
 | Project | Install | Platform |
 | --- | --- | --- |
+| [HerdrAgent](https://github.com/pi-dal/homebrew-tap#herdragent) | `brew install --cask pi-dal/tap/herdr-agent` | macOS 15+ Apple Silicon |
 | [Agent Explorer](https://github.com/pi-dal/agent-explorer) | `brew install --cask pi-dal/tap/agent-explorer` | macOS Apple Silicon |
 | [VoicePi](https://github.com/pi-dal/VoicePi) | `brew install --cask pi-dal/tap/voicepi` | macOS 14+ |
 | [sakamoto](https://github.com/pi-dal/sakamoto) | `brew install pi-dal/tap/sakamoto` | macOS |
@@ -12,6 +13,16 @@ Homebrew packages for pi-dal projects are maintained here rather than in the app
 | [goodnotes-cli](https://github.com/pi-dal/goodnotes-cli) | `brew install pi-dal/tap/goodnotes-cli` | macOS |
 
 The tap is added automatically on first install. For later updates, run `brew update && brew upgrade` (or specify the package). The casks use published release assets and their SHA-256 checksums; update them here when publishing new releases.
+
+## HerdrAgent
+
+Install the macOS 15+ Apple Silicon native PA coordinator app for Herdr & Herdr Core (source repository is private):
+
+```bash
+brew install --cask pi-dal/tap/herdr-agent
+```
+
+The initial 0.1.0 release is ad-hoc signed, not notarized; macOS may require **Open Anyway** in Privacy & Security on first launch. Intel macOS is not supported by this cask.
 
 ## Agent Explorer
 
