@@ -22,7 +22,7 @@ Install the macOS 15+ Apple Silicon native PA coordinator app for Herdr & Herdr 
 brew install --cask pi-dal/tap/herdr-agent
 ```
 
-The initial 0.1.0 release is ad-hoc signed, not notarized; macOS may require **Open Anyway** in Privacy & Security on first launch. Intel macOS is not supported by this cask.
+The release is Developer ID signed, Apple notarized, and stapled for Apple Silicon macOS 15+. Intel macOS is not supported by this cask.
 
 ## Agent Explorer
 
