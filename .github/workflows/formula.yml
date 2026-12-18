@@ -77,3 +77,14 @@ jobs:
           PY
           codesign --verify --deep --strict /Applications/Sakamoto.app
           spctl --assess --type execute --verbose=4 /Applications/Sakamoto.app
+      - name: Verify Oto cask
+        run: |
+          brew audit --cask --strict --online pi-dal/tap/oto
+          brew style --cask pi-dal/tap/oto
+          brew install --cask pi-dal/tap/oto
+          codesign --verify --deep --strict /Applications/Oto.app
+          codesign --display --verbose=4 /Applications/Oto.app 2>&1 | grep -q 'TeamIdentifier=6Y2YB464VU'
+          xcrun stapler validate /Applications/Oto.app
+          spctl --assess --type execute --verbose=4 /Applications/Oto.app
+          lipo /Applications/Oto.app/Contents/MacOS/Oto -verify_arch arm64
+          test "$(plutil -extract LSMinimumSystemVersion raw /Applications/Oto.app/Contents/Info.plist)" = "14.2"

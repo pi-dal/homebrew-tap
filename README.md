@@ -5,6 +5,7 @@ Homebrew packages for pi-dal projects are maintained here rather than in the app
 | Project | Install | Platform |
 | --- | --- | --- |
 | [HerdrAgent](https://github.com/pi-dal/homebrew-tap#herdragent) | `brew install --cask pi-dal/tap/herdr-agent` | macOS 15+ Apple Silicon |
+| [Oto](https://github.com/pi-dal/homebrew-tap#oto) | `brew install --cask pi-dal/tap/oto` | macOS 14.2+ Apple Silicon |
 | [Agent Explorer](https://github.com/pi-dal/agent-explorer) | `brew install --cask pi-dal/tap/agent-explorer` | macOS Apple Silicon |
 | [VoicePi](https://github.com/pi-dal/VoicePi) | `brew install --cask pi-dal/tap/voicepi` | macOS 14+ |
 | [sakamoto](https://github.com/pi-dal/sakamoto) | `brew install pi-dal/tap/sakamoto` | macOS |
@@ -23,6 +24,20 @@ brew install --cask pi-dal/tap/herdr-agent
 ```
 
 The release is Developer ID signed, Apple notarized, and stapled for Apple Silicon macOS 15+. Intel macOS is not supported by this cask.
+
+## Oto
+
+Install the menu-bar Apple Music vocal capture and practice-pack companion for Oto iOS (source repository is private):
+
+```bash
+brew install --cask pi-dal/tap/oto
+```
+
+- **macOS version requirement**: **macOS 14.2 (Sonoma) or later** (`LSMinimumSystemVersion = 14.2`). Earlier macOS Sonoma point releases (**14.0 and 14.1**) and macOS 13 (Ventura) or older are **not supported**, because Apple Music playback capture requires the Core Audio Process Taps API (`AudioHardwareCreateProcessTap`) introduced in macOS 14.2. Compatible with macOS 14.2+, macOS 15 (Sequoia), and newer releases.
+- **Architecture**: **Apple Silicon (`arm64`) only**. Intel macOS is not supported by this cask.
+- **Signing & notarization**: Developer ID signed, Apple notarized, and stapled.
+- **Runtime prerequisites**: `uv` (via `mise` or Homebrew) and `ffmpeg` on `PATH` for local `.otopack` generation; optional AI extras (`audio-separator`, `swift-f0`, `pykakasi`, `pycantonese`, `mlx-whisper`) install on demand into `~/Library/Application Support/Oto/venv`.
+- **macOS permissions**: Grant **System Settings → Privacy & Security → Screen & System Audio Recording** (for Apple Music audio capture) and **Automation → Music** (for reading now-playing metadata).
 
 ## Agent Explorer
 
