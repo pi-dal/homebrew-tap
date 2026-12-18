@@ -12,13 +12,13 @@ cask "oto" do
 
   app "Oto.app"
 
-  caveats <<~EOS
-    Oto requires macOS 14.2 (Sonoma) or later on Apple Silicon (Core Audio Process Taps).
-    Ensure `uv` (via mise or Homebrew) and `ffmpeg` are on PATH for local `.otopack` generation.
-  EOS
-
   zap trash: [
     "~/Library/Application Support/Oto",
     "~/Library/Preferences/com.pidal.oto.mac.plist",
   ]
+
+  caveats <<~EOS
+    Oto requires macOS 14.2 (Sonoma) or later on Apple Silicon (Core Audio Process Taps).
+    Ensure `uv` (via mise or Homebrew) and `ffmpeg` are on PATH for local `.otopack` generation.
+  EOS
 end
