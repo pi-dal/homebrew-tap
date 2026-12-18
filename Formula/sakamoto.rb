@@ -1,11 +1,11 @@
 class Sakamoto < Formula
   desc "Mouse-friendly macOS sing-box TUI with Shadowrocket config import"
   homepage "https://github.com/pi-dal/sakamoto"
-  url "https://github.com/pi-dal/sakamoto/archive/refs/tags/v0.2.33.tar.gz"
-  sha256 "c65b16928275fb6a8f3847718df8d2c11c1bb09f76aa77ec516815844940b4b9"
+  url "https://github.com/pi-dal/sakamoto/archive/refs/tags/v0.2.34.tar.gz"
+  sha256 "5c0313784c124c57568b335918a8fce32f30e63da3e83aa951ef14389736ce43"
   license "GPL-3.0-or-later"
 
-  depends_on "go@1.26" => :build
+  depends_on "go" => :build
   depends_on :macos
   depends_on "sing-box"
 
@@ -17,7 +17,7 @@ class Sakamoto < Formula
     system "go", "build", *std_go_args(output: bin/"sakamoto", ldflags: "-s -w"), *gcflags, "./cmd/sakamoto"
     system "codesign", "--force", "--sign", "-", bin/"sakamoto"
     ENV["CGO_ENABLED"] = "0"
-    system "go", "build", "-trimpath", "-ldflags=-s -w -X main.version=#{version}",
+    system "go", "build", "-trimpath", "-ldflags=-s -w -X main.version=#{version}", *gcflags,
            "-o", "scripts/sakamoto-rescue", "./cmd/sakamoto-rescue"
     system "codesign", "--force", "--sign", "-", "scripts/sakamoto-rescue"
     system "codesign", "--verify", "--strict", "scripts/sakamoto-rescue"
