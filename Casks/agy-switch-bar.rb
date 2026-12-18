@@ -1,6 +1,6 @@
 cask "agy-switch-bar" do
-  version "0.3.0"
-  sha256 "39d9dc7e17e0ba97d40b72a1d3f8440232c1d142fd53a372df028b29fbaa19ad"
+  version "0.4.0"
+  sha256 "8c549e986ac7140fa3b798c27f3e02b64b1db54db99da2907d03f35455f286c9"
 
   url "https://github.com/pi-dal/agy-switch/releases/download/bar-v#{version}/agy-switch-bar-#{version}-darwin-universal.zip"
   name "Agy Switch Bar"

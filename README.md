@@ -91,7 +91,7 @@ brew install --cask pi-dal/tap/agy-switch-bar
 open -a "Agy Switch Bar"
 ```
 
-Agy Switch Bar 0.3.0 requires agy-switch 0.4.0 or later. If Homebrew kept an older version, run `brew upgrade pi-dal/tap/agy-switch`. The universal app is ad-hoc signed. Apple has not notarized it, so macOS may block first launch. Review the [terms of use](https://github.com/pi-dal/agy-switch#terms-of-use) before use.
+Agy Switch Bar 0.4.0 requires agy-switch 0.5.0 or later. If Homebrew kept an older version, run `brew upgrade pi-dal/tap/agy-switch`. The universal app is ad-hoc signed. Apple has not notarized it, so macOS may block first launch. Review the [terms of use](https://github.com/pi-dal/agy-switch#terms-of-use) before use.
 
 ## agy-switch
 
