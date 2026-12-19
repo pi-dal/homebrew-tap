@@ -1,6 +1,6 @@
 cask "oto" do
-  version "1.0.1"
-  sha256 "d148c8c250c7788f1797fe8798bf27962dfe4cba617ff2bfbfcb7de4ad3d74bb"
+  version "1.0.2"
+  sha256 "d34fbb13bfaa65fcf67fb7689fb4249d622bf1d58135dd1308503458a050bfb2"
 
   url "https://github.com/pi-dal/homebrew-tap/releases/download/oto-v#{version}/Oto-#{version}-darwin-arm64.zip"
   name "Oto"
