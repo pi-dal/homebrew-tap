@@ -1,8 +1,8 @@
 class Sakamoto < Formula
   desc "Mouse-friendly macOS sing-box TUI with Shadowrocket config import"
   homepage "https://github.com/pi-dal/sakamoto"
-  url "https://github.com/pi-dal/sakamoto/archive/refs/tags/v0.2.35.tar.gz"
-  sha256 "c3b667ba531878ed776c1386bb6ac7de8822b33271e41dc111432ab67ac2d06b"
+  url "https://github.com/pi-dal/sakamoto/archive/refs/tags/v0.2.36.tar.gz"
+  sha256 "3ed8554e8fed7c9c3a101c4454775799fe24a0c94585cdf897e1b012c7aac954"
   license "GPL-3.0-or-later"
 
   depends_on "go" => :build
