@@ -1,9 +1,9 @@
 cask "sakamoto-desktop" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.2.34"
-  sha256 arm:   "5213a54f68b200c6613037fd7c8ac9c797175a405527d0f6c0197b23c1954776",
-         intel: "85ac44ed6c4983ee5d85487a7c3600da7d035c25f142ab038cde4f431f4704c4"
+  version "0.2.35"
+  sha256 arm:   "f160ab7973aa0d35d02d8caac6d014ae50aba1254eaee1e6a0c72a74bc0c4cc5",
+         intel: "04d759e7a7246b8d6f784d76889722f6dc84fb7d735f065c7bb23c4c25c84de4"
 
   url "https://github.com/pi-dal/sakamoto/releases/download/desktop-v#{version}/sakamoto-menubar-v#{version}-darwin-#{arch}.zip"
   name "Sakamoto"
