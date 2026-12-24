@@ -4,6 +4,8 @@ Homebrew packages for pi-dal projects are maintained here rather than in the app
 
 | Project | Install | Platform |
 | --- | --- | --- |
+| [SmashMem Desktop](https://github.com/pi-dal/SmashMem) | `brew install --cask pi-dal/tap/smashmem-desktop` | macOS 13+ Universal |
+| [smashmem](https://github.com/pi-dal/SmashMem) | `brew install pi-dal/tap/smashmem` | macOS Universal |
 | [HerdrAgent](https://github.com/pi-dal/homebrew-tap#herdragent) | `brew install --cask pi-dal/tap/herdr-agent` | macOS 15+ Apple Silicon |
 | [Oto](https://github.com/pi-dal/homebrew-tap#oto) | `brew install --cask pi-dal/tap/oto` | macOS 14.2+ Apple Silicon |
 | [Agent Explorer](https://github.com/pi-dal/agent-explorer) | `brew install --cask pi-dal/tap/agent-explorer` | macOS Apple Silicon |
@@ -127,3 +129,14 @@ Local macOS CLI (`goodnotes`) for `Goodnotes.app` — headless read-only contain
 brew install pi-dal/tap/goodnotes-cli
 goodnotes status
 ```
+
+## SmashMem Desktop & CLI
+
+Native macOS Three-Layer Graph (`M0 / E / D`) memory workbench built in Go + MyGo on SMASH, with embedded PostgreSQL 16, TUI (`smashmem tui`), CLI, MCP (`stdio` & HTTP), OpenAPI 3.1 (`/docs`), local Magpie gateway integration, and `pi` / `codex` / `claude code` / `agy` session importers. Source and license: [pi-dal/SmashMem](https://github.com/pi-dal/SmashMem).
+
+```bash
+brew install pi-dal/tap/smashmem
+brew install --cask pi-dal/tap/smashmem-desktop
+```
+
+The desktop cask is universal (Apple Silicon + Intel), ad-hoc signed, and not notarized; macOS may require **Open Anyway** in Privacy & Security on first launch.
