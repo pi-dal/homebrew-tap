@@ -1,6 +1,6 @@
 cask "smashmem-desktop" do
-  version "0.1.4"
-  sha256 "857cbf10787a76ffab4fa1822dc6d7861de6cf899e91bdb9f27481836b6b4d05"
+  version "0.1.5"
+  sha256 "7dee63d5328b4bd1fd13aeb79c309d5f18cf657802bd943c4fd9e6d1eaf51920"
 
   url "https://github.com/pi-dal/SmashMem/releases/download/v#{version}/smashmem-desktop-#{version}-darwin-universal.zip"
   name "SmashMem"
