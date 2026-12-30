@@ -1,6 +1,6 @@
 cask "smashmem-desktop" do
-  version "0.1.8"
-  sha256 "eaa81b9f04cd91bf5242a4760c824bacbd84cfdaa67f06cf9d2f2430d1785071"
+  version "0.1.9"
+  sha256 "728f1b738acd657fcebd23ba038b3857c78963d0342c452beb852864e2e423fa"
 
   url "https://github.com/pi-dal/SmashMem/releases/download/v#{version}/smashmem-desktop-#{version}-darwin-universal.zip"
   name "SmashMem"
@@ -15,6 +15,5 @@ cask "smashmem-desktop" do
   caveats <<~EOS
     SmashMem embeds the local PostgreSQL 16 + HTTP/MCP engine directly in-process.
     Open SmashMem from Applications; configuration is saved to ~/.smashmem/config.json.
-    This release is ad-hoc signed and not notarized; macOS may ask to Open Anyway on first launch.
   EOS
 end
