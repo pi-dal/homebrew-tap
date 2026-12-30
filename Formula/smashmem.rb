@@ -1,8 +1,8 @@
 class Smashmem < Formula
   desc "Three-layer graph memory workbench (CLI, TUI, MCP, and OpenAPI) on SMASH"
   homepage "https://github.com/pi-dal/SmashMem"
-  url "https://github.com/pi-dal/SmashMem/releases/download/v0.1.7/smashmem-0.1.7-darwin-universal.tar.gz"
-  sha256 "2b012e2d24d563e99fe57d0990e0927023e66e331080f296f09a6bd236447080"
+  url "https://github.com/pi-dal/SmashMem/releases/download/v0.1.8/smashmem-0.1.8-darwin-universal.tar.gz"
+  sha256 "35c10c9302ecdbef09783b16f4529ba0b926e5b38435839acf7ea429b84fb76a"
   license "MIT"
 
   depends_on :macos
